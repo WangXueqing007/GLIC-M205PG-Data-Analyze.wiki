@@ -7,7 +7,12 @@ Dec 7th.
  ** It should be noted that these actions performed with the mouse only change your viewpoint and do not change any of the atomic coordinates associated with the molecule.**
 -->Graphical Representations
  ** Each representation is defined by four main parameters: the selection of atoms included in the representation, the drawing style, the coloring method, and the material. **
-  
+  Remember to * press the Apply button or hit the Enter/Return key on your keyboard
+  Lysines play a fundamental role in the configuration of polyubiquitin chains.
+-->Sequence Viewer Extension
+  B-value field (temperature factor)
+
+
 Command line:
   set sel1 [atomselect top "resid 205 and chain A"]
   set prot [atomselect 0 "protein"]
