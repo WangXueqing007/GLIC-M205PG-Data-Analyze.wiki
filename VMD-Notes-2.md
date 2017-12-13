@@ -52,3 +52,8 @@ Q: I ran RMSD on m205p apo. Why are the first several lines of .agr shown like t
 **@title "Rmsd vs Frame "(protein and name CA) and noh""**
 **@s0 legend "m205p_holo.pdb (0)"**
  ->You used the wrong file...
+
+Dec 13th:
+Q: Why do you need to calculate the shape of the pocket and how do you do that?
+Q: How to calculate the standard variation of RMSD?
+Observation: for the matrix file got from RMSD, some excel version can recognize it as 2 columns but some cannot.
