@@ -57,3 +57,12 @@ Dec 13th:
 Q: Why do you need to calculate the shape of the pocket and how do you do that?
 Q: How to calculate the standard variation of RMSD?
 Observation: for the matrix file got from RMSD, some excel version can recognize it as 2 columns but some cannot.
+
+Dec 16th:
+Q: What does the time restrain in cmx RMSF mean?
+E.g. (python plot): 
+`t1=[50,120,150,200]
+t2=[0,0.1,0.2,0.3]
+ax.plot(t1,t2,'k--')
+ax.plot((6,0.1),(200,0.3),'k--')`
+_**t1,t2->works; two dots->dozens't work**_
