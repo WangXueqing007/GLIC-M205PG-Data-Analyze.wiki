@@ -1,0 +1,11 @@
+Dec 18th:
+System file works!!
+In bash:
+cd -a
+nano .profile
+**write: export VMD="/Applications/VMD*/Contents/vmd/vmd_MACOSXX86"**
+**run:**$VMD
+`tip:The 'Applications' folder (under root directory) is two layers up ~`
+
+Dec 21st:
+System file (environmental variables don't work again...So do Dec 20th...)
