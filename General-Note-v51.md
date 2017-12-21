@@ -43,3 +43,5 @@ wspace = 0.2   # the amount of width reserved for blank space between subplots,
                # expressed as a fraction of the average axis width
 hspace = 0.2   # the amount of height reserved for white space between subplots,
                # expressed as a fraction of the average axis height`
+
+##Dec 21st:
