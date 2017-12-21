@@ -45,3 +45,10 @@ hspace = 0.2   # the amount of height reserved for white space between subplots,
                # expressed as a fraction of the average axis height`
 
 ##Dec 21st:
+Legend in subplots:
+`ax1.plot(xtr, color='r', label='HHZ 1')
+ax1.legend(loc="upper right")
+ax2.plot(xtr, color='r', label='HHN')
+ax2.legend(loc="upper right")
+ax3.plot(xtr, color='r', label='HHE')
+ax3.legend(loc="upper right")`
