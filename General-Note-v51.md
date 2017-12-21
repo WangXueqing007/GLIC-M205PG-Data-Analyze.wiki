@@ -8,7 +8,6 @@ _Doesn't work...(dictionary)_
 #fig.subplots_adjust(bottom=0.025, left=0.025, top = 0.975, right=0.975)
 fig.subplots_adjust(left=0.05, right=0.975, wspace=0.3, hspace=0.25)
 #plt.suptitle ('Protein RMSD')
-#
 ax1.plot(frame_apo_m205p_CA,rmsd_apo_m205p_CA,'k')
 ax1.set_xlabel('Time(ns)')
 ax1.set_ylabel('RMSD(A)')
@@ -20,7 +19,6 @@ plt.plot(list_frame1,list_RMSD1)
 plt.xlabel('Time(ns)')
 plt.ylabel('RMSD(A)')
 plt.title('M205P apo')
-#
 plt.subplot(222)
 plt.plot(list_frame2,list_RMSD2)
 plt.xlabel('Time(ns)')
